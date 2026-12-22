@@ -171,7 +171,7 @@ See the [releases](releases/) directory for version history and downloads.
 
 ## 🤝 Contributing
 
-Found a bug or have a feature request? Please [open an issue](https://github.com/statelessnessone/athlete-filters/issues) on this repository.
+Found a bug or have a feature request? Please [open an issue](https://github.com/statelessnessone/lens-for-strava/issues) on this repository.
 
 ## 📄 License
 
