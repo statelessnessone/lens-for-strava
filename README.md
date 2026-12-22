@@ -1,4 +1,4 @@
-# Athlete Filters
+# Lens for Strava
 
 A cross-browser extension for Firefox and Chrome that helps you organize your Strava feed by creating athlete groups and filtering activities. Gain control over your feed with powerful filtering, batch selection, and smart organization tools.
 
