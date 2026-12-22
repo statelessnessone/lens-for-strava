@@ -1,6 +1,55 @@
 {
   "releases": [
     {
+      "version": "0.6.1",
+      "date": "2026-12-22",
+      "firefox": "strava-athlete-filters-0.6.1.xpi",
+      "chrome": "strava-athlete-filters-0.6.1.zip",
+      "description": "Release version 0.6.1",
+      "changes": [
+        {
+          "type": "fixed",
+          "text": "Athlete names in the Follow Tracker history (sidebar and popup) were inserted as HTML, so a crafted name or backup file could inject markup. They are now shown as plain text"
+        },
+        {
+          "type": "fixed",
+          "text": "A failed or incomplete follow scan could overwrite your saved lists and record everyone as lost. Scans that come back empty, have an empty later page, or exceed the page limit now stop with an error and save nothing"
+        },
+        {
+          "type": "fixed",
+          "text": "Pressing Escape while renaming a group saved the new name instead of cancelling (and closed the panel)"
+        },
+        {
+          "type": "fixed",
+          "text": "Clicking Give Kudos twice quickly could start two runs, and an error mid-run left the button disabled"
+        },
+        {
+          "type": "fixed",
+          "text": "Long follow scans could be cut off by Chrome stopping the extension's background worker"
+        },
+        {
+          "type": "fixed",
+          "text": "The popup offered a \"Muted Athletes\" filter that only cleared all filters; it has been removed"
+        },
+        {
+          "type": "fixed",
+          "text": "The segment page listed \"Muted Athletes\" as a list, and selecting it hid every row"
+        },
+        {
+          "type": "fixed",
+          "text": "Names in CSV exports that start with =, +, - or @ are no longer read as spreadsheet formulas"
+        },
+        {
+          "type": "fixed",
+          "text": "\"What's New\" was empty for 0.6.0"
+        },
+        {
+          "type": "removed",
+          "text": "Passive follow capture on your followers/following pages, which saved data nothing ever read"
+        }
+      ]
+    },
+    {
       "version": "0.6.0",
       "date": "2026-12-22",
       "firefox": "strava-athlete-filters-0.6.0.xpi",
