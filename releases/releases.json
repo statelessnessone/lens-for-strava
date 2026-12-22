@@ -1,57 +1,38 @@
 {
   "releases": [
     {
-      "version": "0.4.0",
-      "date": "2026-11-15",
-      "firefox": "strava-athlete-filters-0.4.0.xpi",
-      "chrome": "strava-athlete-filters-0.4.0.zip",
-      "description": "Release version 0.4.0",
+      "version": "0.5.1",
+      "date": "2026-12-22",
+      "firefox": "strava-athlete-filters-0.5.1.xpi",
+      "chrome": "strava-athlete-filters-0.5.1.zip",
+      "description": "Release version 0.5.1",
       "changes": [
         {
-          "type": "added",
-          "text": "**Filter menu** — the filter icon next to the Give Kudos button is now a button that opens a menu of independent toggle switches: Hide muted athletes, Ungrouped, No Kudos, and one switch per group. The menu stays open while you flip several switches and is keyboard accessible (arrows, Home/End, Space/Enter, Esc)"
-        },
-        {
-          "type": "added",
-          "text": "**Filtering indicator** — the filter icon pulses while a filtering pass is running"
-        },
-        {
-          "type": "added",
-          "text": "**\"No follow-back\" badge** in the main activity feed for athletes you follow who do not follow you back, derived from the latest Follow Tracker snapshot"
-        },
-        {
-          "type": "added",
-          "text": "**\"Muted\" badge in the feed** whenever muted athletes are visible (Hide muted athletes switched off)"
-        },
-        {
-          "type": "changed",
-          "text": "The filter dropdown (`Group:` label and selector) is removed in favour of the filter menu; the popup's filter selector still works but sets a single filter, replacing the toggles"
-        },
-        {
-          "type": "changed",
-          "text": "Group-activity (\"rode with\") cards are hidden by muting only when every athlete in the card is muted; if anybody in the card is not muted, the whole card is shown"
-        },
-        {
-          "type": "changed",
-          "text": "The old \"show only muted\" feed view is removed; muted athletes are managed through the Hide muted athletes switch"
-        },
-        {
-          "type": "changed",
-          "text": "Removed the hard cap on processed links and observations in the feed; already-processed links are skipped, so work stays bounded by new content"
-        },
-        {
           "type": "fixed",
-          "text": "Feed labelling and filtering no longer stop partway down the feed after Strava's UI update — entries deep in the feed are now labelled and filtered"
-        },
-        {
-          "type": "fixed",
-          "text": "No Kudos filter no longer shows entries that already have kudos given"
-        },
-        {
-          "type": "fixed",
-          "text": "The Muted badge now displays next to athlete names in the feed"
+          "text": "The \"Since Last Scan\" box in the Follow Tracker counted every event ever recorded. It now counts only the most recent scan's events, and says \"No changes in the last scan\" when there were none"
         }
       ]
+    },
+    {
+      "version": "0.5.0",
+      "date": "2026-12-22",
+      "firefox": "strava-athlete-filters-0.5.0.xpi",
+      "chrome": "strava-athlete-filters-0.5.0.zip",
+      "description": "Release version 0.5.0"
+    },
+    {
+      "version": "0.4.1",
+      "date": "2026-12-22",
+      "firefox": "strava-athlete-filters-0.4.1.xpi",
+      "chrome": "strava-athlete-filters-0.4.1.zip",
+      "description": "Release version 0.4.1"
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-12-02",
+      "firefox": "strava-athlete-filters-0.4.0.xpi",
+      "chrome": "strava-athlete-filters-0.4.0.zip",
+      "description": "Release version 0.4.0"
     },
     {
       "version": "0.3.0",
