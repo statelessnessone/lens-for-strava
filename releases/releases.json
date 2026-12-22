@@ -1,6 +1,23 @@
 {
   "releases": [
     {
+      "version": "0.6.0",
+      "date": "2026-12-22",
+      "firefox": "strava-athlete-filters-0.6.0.xpi",
+      "chrome": "strava-athlete-filters-0.6.0.zip",
+      "description": "Release version 0.6.0",
+      "changes": [
+        {
+          "type": "changed",
+          "text": "**Renamed to Lens for Strava** — the extension name, toolbar title, sidebar and popup headings, About tab, the project site and the docs now read \"Lens for Strava\" instead of \"Athlete Filters\". Nothing else changes: your saved data, backups and extension ID are untouched, and the repository, website addresses and store links keep their current addresses for now (#34)"
+        },
+        {
+          "type": "changed",
+          "text": "**New website address** — the project site now lives at https://statelessnessone.github.io/lens-for-strava/ (the GitHub repository was renamed to `lens-for-strava`). The old `athlete-filters` address keeps working and redirects to the new one, including privacy, support, install and release-notes pages. The in-extension links (About tab, popup, what's-new) now point at the new address (#34, #35, #32)"
+        }
+      ]
+    },
+    {
       "version": "0.5.1",
       "date": "2026-12-22",
       "firefox": "strava-athlete-filters-0.5.1.xpi",
