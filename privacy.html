@@ -30,71 +30,71 @@
 
     <main class="container">
         <section>
-            <p><strong>Last Updated:</strong> February 4, 2026</p>
+            <p><strong>Last Updated:</strong> December 25, 2026</p>
 
             <h2>Overview</h2>
-            <p>Lens for Strava is a browser extension that helps you organize your Strava feed. This privacy policy explains how we handle your data.</p>
+            <p>Lens for Strava is a browser extension that helps you organize your Strava feed and review your training. This policy explains what it reads, what it keeps and where. Items marked <em>(0.7.0)</em> apply from version 0.7.0.</p>
 
             <h2>Data Collection</h2>
-            <p><strong>We do not collect, transmit, or share any of your personal data.</strong> All data remains local to your browser.</p>
+            <p><strong>We do not collect, transmit, or share any of your personal data.</strong> We run no server for the extension. What it keeps stays in your browser.</p>
 
-            <h3>What Data is Stored Locally</h3>
-            <p>The extension stores the following information in your browser's local storage:</p>
+            <h3>What the extension reads</h3>
+            <p>The extension reads Strava pages, using your signed-in session, only to provide its features:</p>
             <ul>
-                <li><strong>Athlete Groups:</strong> The groups you create and the athletes you add to them</li>
-                <li><strong>Preferences:</strong> Your selected filter and display preferences</li>
-                <li><strong>Athlete Information:</strong> Names and IDs of athletes from your Strava feed (obtained from public Strava pages you visit)</li>
+                <li>Athlete names and IDs from your feed and other pages you visit</li>
+                <li>Your followers and following lists, when you run a Follow Tracker scan</li>
+                <li>Strava's list of activity types</li>
+                <li><em>(0.7.0)</em> Details of activities you view, and your recent activities, including private ones</li>
+                <li><em>(0.7.0)</em> For activity analysis: power, heart rate, speed, elevation and GPS position data from an activity</li>
             </ul>
 
-            <h3>Local Storage Only</h3>
-            <p>All data is stored exclusively in your browser using the browser's local storage API. This data:</p>
+            <h3>What is stored in your browser</h3>
             <ul>
-                <li>Never leaves your device</li>
-                <li>Is never transmitted to any server</li>
-                <li>Is never shared with third parties</li>
-                <li>Remains under your complete control</li>
+                <li><strong>Athlete groups</strong> and muted athletes: names and IDs</li>
+                <li><strong>Follow Tracker:</strong> snapshots of your followers and following, and the history of changes</li>
+                <li><strong>Your Strava athlete ID</strong></li>
+                <li><strong>Settings:</strong> filters, sidebar layout, activity types, scan and kudos settings</li>
+                <li><strong>Kudos counts</strong>, used to stay within Strava's limits</li>
+                <li><em>(0.7.0)</em> <strong>Activity titles:</strong> up to 15 of your own, used to match your writing style</li>
+                <li><em>(0.7.0)</em> <strong>Coach settings:</strong> your FTP and maximum heart rate, if you enter them</li>
+                <li><em>(0.7.0)</em> <strong>Which page elements you hide</strong></li>
+                <li><em>(0.7.0)</em> <strong>Workout history</strong> (Chrome only), a summary of each of your own activities you view: name, date, sport, distance, climbing, approximate start and finish locations (to about 1&nbsp;km), duration, power, heart rate, speed and training zones</li>
             </ul>
+
+            <h2>On-device AI <em>(0.7.0)</em></h2>
+            <p>Activity titles and workout coaching use Chrome's built-in AI model, which runs on your computer. Your activity data is not sent to a cloud AI service. The model is downloaded once by Chrome, from Google, when you ask for it; Google's terms and privacy policy cover Chrome itself. These features are not available in browsers without the model.</p>
+
+            <h2>Network Requests</h2>
+            <p>The extension sends requests only to Strava, to read the pages and data listed above and to carry out actions you start, such as giving kudos. It sends nothing to us or to anyone else.</p>
 
             <h2>Permissions Explained</h2>
-            <p>The extension requests the following permissions:</p>
-
-            <h3>Storage Permission</h3>
-            <p><strong>Why:</strong> To save your athlete groups and preferences locally in your browser</p>
-            <p><strong>Data:</strong> Group names, athlete lists, and filter preferences</p>
-
+            <h3>Storage</h3>
+            <p><strong>Why:</strong> To keep the data listed above in your browser.</p>
             <h3>Strava.com Access</h3>
-            <p><strong>Why:</strong> To read athlete information from Strava pages and add filtering controls to your feed</p>
-            <p><strong>What we access:</strong> Publicly visible athlete names and IDs from pages you visit on Strava</p>
-            <p><strong>Note:</strong> We only read publicly available information that is already displayed on the page</p>
+            <p><strong>Why:</strong> To read the information above and add the extension's controls to Strava pages.</p>
+            <h3>Side Panel <em>(0.7.0, Chrome only)</em></h3>
+            <p><strong>Why:</strong> To show the workout coach beside the activity you are viewing.</p>
+
+            <h2>Changes Made on Strava</h2>
+            <ul>
+                <li><strong>Kudos</strong> are given only when you click Give Kudos</li>
+                <li><em>(0.7.0)</em> A suggested title or note is put into Strava's edit form only when you choose it, and is saved only when you save the activity</li>
+                <li>The extension does not post comments, change your account settings, or access your password</li>
+            </ul>
 
             <h2>Third-Party Services</h2>
-            <p>This extension does not integrate with any third-party analytics, advertising, or tracking services. We do not use cookies beyond what your browser provides for local storage.</p>
+            <p>The extension contains no analytics, advertising or tracking. This website (not the extension) uses Google Analytics to count visits, which sets cookies and sends usage information to Google.</p>
 
             <h2>Data Export and Deletion</h2>
-            <p>You have full control over your data:</p>
             <ul>
-                <li><strong>Export:</strong> Use the "Export Data" feature in the extension to download your groups and settings as a JSON file</li>
-                <li><strong>Delete:</strong> Use the "Clear All Data" feature to permanently remove all stored information</li>
-                <li><strong>Uninstall:</strong> Removing the extension will delete all stored data from your browser</li>
+                <li><strong>Export:</strong> "Export Data" in the sidebar, or "Export Backup" in the toolbar popup, saves your stored data to a JSON file, including follower history, activity titles and coach settings. Workout history is not included.</li>
+                <li><strong>Delete Follow Tracker data:</strong> use the clear option in the Follow Tracker</li>
+                <li><strong>Delete workout history</strong> <em>(0.7.0)</em>: use "Delete workout history" in the coach panel's settings</li>
+                <li><strong>Delete everything:</strong> remove the extension</li>
             </ul>
 
             <h2>Security</h2>
-            <p>Since all data is stored locally in your browser and never transmitted, your information is as secure as your browser's local storage. We recommend:</p>
-            <ul>
-                <li>Keep your browser up to date</li>
-                <li>Use the export feature to back up your groups</li>
-                <li>Be cautious when sharing exported JSON files as they contain your group configurations</li>
-            </ul>
-
-            <h2>Changes to Athletes on Strava</h2>
-            <p>The extension only reads publicly available information from Strava. We do not:</p>
-            <ul>
-                <li>Modify your Strava profile</li>
-                <li>Post or comment on your behalf</li>
-                <li>Access private activities or data</li>
-                <li>Change your Strava settings</li>
-                <li>Access your password or authentication tokens</li>
-            </ul>
+            <p>Your information is as secure as your browser and computer. Keep your browser up to date, and be careful when sharing backup files: they contain the athletes you follow, your groups and your settings.</p>
 
             <h2>Children's Privacy</h2>
             <p>This extension does not knowingly collect information from anyone under 13 years of age. The extension is designed for use with Strava, which requires users to be at least 13 years old.</p>
