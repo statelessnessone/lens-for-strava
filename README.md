@@ -30,33 +30,10 @@ A cross-browser extension for Firefox and Chrome that helps you organize your St
 
 ## 🚀 Installation
 
-### Firefox
+Install from the official store:
 
-Download the latest `.xpi` file from the [releases](releases/) directory and install it in Firefox:
-
-1. Download `strava-athlete-filters-X.X.X-firefox.xpi`
-2. Open Firefox and navigate to `about:addons`
-3. Click the gear icon ⚙️ and select "Install Add-on From File..."
-4. Select the downloaded `.xpi` file
-5. Click "Add" when prompted
-
-Alternatively, for development:
-1. Navigate to `about:debugging#/runtime/this-firefox`
-2. Click "Load Temporary Add-on"
-3. Select the downloaded `.xpi` file
-
-### Chrome
-
-Download the latest `.zip` file from the [releases](releases/) directory and install it in Chrome:
-
-1. Download `strava-athlete-filters-X.X.X-chrome.zip`
-2. Extract the ZIP file to a folder on your computer
-3. Open Chrome and navigate to `chrome://extensions/`
-4. Enable "Developer mode" (toggle in top-right corner)
-5. Click "Load unpacked"
-6. Select the extracted folder
-
-**Note:** Chrome extensions loaded this way are considered "unpacked" and will show a developer mode warning.
+- [Chrome Web Store](https://chromewebstore.google.com/detail/athlete-filters/gfdihkjoekbhkiifejggkhjnmfbojcgf)
+- [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/athlete-filters/)
 
 ## 📖 Usage Guide
 
@@ -167,7 +144,7 @@ The extension includes rate limiting to prevent performance issues. If you notic
 
 ## 📊 Version History
 
-See the [releases](releases/) directory for version history and downloads.
+See the [release notes](releases/) for version history.
 
 ## 🤝 Contributing
 

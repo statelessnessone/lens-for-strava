@@ -44,7 +44,7 @@
             border: 2px solid white;
             box-shadow: 0 0 0 2px #ddd;
         }
-        .release-card.latest::before {
+        .release-card:first-of-type::before {
             background: #fc4c02;
             box-shadow: 0 0 0 2px #fc4c02;
         }
@@ -117,11 +117,6 @@
             background: #fff3e0;
             color: #e65100;
         }
-        .download-row {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
         .install-strip {
             display: flex;
             gap: 16px;
@@ -137,14 +132,6 @@
             text-decoration: underline;
         }
     </style>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HLRZZ9N1ZY"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-HLRZZ9N1ZY');
-    </script>
 </head>
 <body>
     <header>
@@ -171,7 +158,192 @@
                 </div>
             </div>
             <div class="releases-timeline" id="releases-list">
-                <p style="color:#888;">Loading releases…</p>
+                <!-- releases -->
+                <article class="release-card" id="v0.7.1">
+                    <div class="release-header">
+                        <span class="release-version">v0.7.1</span>
+                    </div>
+                    <div class="release-date">December 25, 2026</div>
+                    <ul class="changes-list">
+                        <li><span class="change-tag added">Added</span><span>Workout coach in Chrome's side panel: normalized power, intensity, variability, heart rate drift, zones and interval fade, with plain findings on effort, endurance, intervals, pacing and progress. Works without the AI model. Separate cycling and running FTP. Adds the <code>sidePanel</code> permission (Chrome only) (#80)</span></li>
+                        <li><span class="change-tag added">Added</span><span>Comparison with similar past workouts, from a history of your own activities kept in the browser as you view them (#79)</span></li>
+                        <li><span class="change-tag added">Added</span><span>Activity title and description ideas on the activity edit form, in five styles, with a "✨ Rename" link on your activity pages, using Chrome's built-in AI model on your computer (#77, #78)</span></li>
+                        <li><span class="change-tag added">Added</span><span>Follow-up questions to the coach, where the AI model runs</span></li>
+                        <li><span class="change-tag added">Added</span><span>"AI &amp; Coach" under Settings, with the model's status and how to turn it on</span></li>
+                        <li><span class="change-tag added">Added</span><span>Hide parts of Strava pages (footer, footer links and promos, Your Challenges, Your Clubs, Suggested Friends, the legal links block) from Settings → Page or the popup. Included in backups (#54)</span></li>
+                    </ul>
+                </article>
+                <article class="release-card" id="v0.6.1">
+                    <div class="release-header">
+                        <span class="release-version">v0.6.1</span>
+                    </div>
+                    <div class="release-date">December 22, 2026</div>
+                    <ul class="changes-list">
+                        <li><span class="change-tag fixed">Fixed</span><span>Athlete names in the Follow Tracker history (sidebar and popup) were inserted as HTML, so a crafted name or backup file could inject markup. They are now shown as plain text</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>A failed or incomplete follow scan could overwrite your saved lists and record everyone as lost. Scans that come back empty, have an empty later page, or exceed the page limit now stop with an error and save nothing</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Pressing Escape while renaming a group saved the new name instead of cancelling (and closed the panel)</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Clicking Give Kudos twice quickly could start two runs, and an error mid-run left the button disabled</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Long follow scans could be cut off by Chrome stopping the extension's background worker</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>The popup offered a "Muted Athletes" filter that only cleared all filters; it has been removed</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>The segment page listed "Muted Athletes" as a list, and selecting it hid every row</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Names in CSV exports that start with =, +, - or @ are no longer read as spreadsheet formulas</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>"What's New" was empty for 0.6.0</span></li>
+                        <li><span class="change-tag removed">Removed</span><span>Passive follow capture on your followers/following pages, which saved data nothing ever read</span></li>
+                    </ul>
+                </article>
+                <article class="release-card" id="v0.6.0">
+                    <div class="release-header">
+                        <span class="release-version">v0.6.0</span>
+                    </div>
+                    <div class="release-date">December 22, 2026</div>
+                    <ul class="changes-list">
+                        <li><span class="change-tag changed">Changed</span><span><strong>Renamed to Lens for Strava</strong> — the extension name, toolbar title, sidebar and popup headings, About tab, the project site and the docs now read "Lens for Strava" instead of "Athlete Filters". Nothing else changes: your saved data, backups and extension ID are untouched, and the repository, website addresses and store links keep their current addresses for now (#34)</span></li>
+                        <li><span class="change-tag changed">Changed</span><span><strong>New website address</strong> — the project site now lives at https://statelessnessone.github.io/lens-for-strava/ (the GitHub repository was renamed to <code>lens-for-strava</code>). The old <code>athlete-filters</code> address keeps working and redirects to the new one, including privacy, support, install and release-notes pages. The in-extension links (About tab, popup, what's-new) now point at the new address (#34, #35, #32)</span></li>
+                    </ul>
+                </article>
+                <article class="release-card" id="v0.5.1">
+                    <div class="release-header">
+                        <span class="release-version">v0.5.1</span>
+                    </div>
+                    <div class="release-date">December 22, 2026</div>
+                    <ul class="changes-list">
+                        <li><span class="change-tag fixed">Fixed</span><span>The "Since Last Scan" box in the Follow Tracker counted every event ever recorded. It now counts only the most recent scan's events, and says "No changes in the last scan" when there were none</span></li>
+                    </ul>
+                </article>
+                <article class="release-card" id="v0.5.0">
+                    <div class="release-header">
+                        <span class="release-version">v0.5.0</span>
+                    </div>
+                    <div class="release-date">December 22, 2026</div>
+                </article>
+                <article class="release-card" id="v0.4.1">
+                    <div class="release-header">
+                        <span class="release-version">v0.4.1</span>
+                    </div>
+                    <div class="release-date">December 22, 2026</div>
+                </article>
+                <article class="release-card" id="v0.4.0">
+                    <div class="release-header">
+                        <span class="release-version">v0.4.0</span>
+                    </div>
+                    <div class="release-date">December 2, 2026</div>
+                </article>
+                <article class="release-card" id="v0.3.0">
+                    <div class="release-header">
+                        <span class="release-version">v0.3.0</span>
+                    </div>
+                    <div class="release-date">November 15, 2026</div>
+                </article>
+                <article class="release-card" id="v0.2.2">
+                    <div class="release-header">
+                        <span class="release-version">v0.2.2</span>
+                    </div>
+                    <div class="release-date">July 22, 2026</div>
+                </article>
+                <article class="release-card" id="v0.2.1">
+                    <div class="release-header">
+                        <span class="release-version">v0.2.1</span>
+                    </div>
+                    <div class="release-date">April 24, 2026</div>
+                    <ul class="changes-list">
+                        <li><span class="change-tag added">Added</span><span>Partial rescan — when the live count monitor detects a change, only the list(s) whose count changed are re-fetched; the unchanged list is reused from the existing snapshot</span></li>
+                        <li><span class="change-tag added">Added</span><span>Forced full-scan interval — if both lists have not been fully scanned within a configurable number of days (default: 14), the rescan is automatically promoted to a full scan to catch any drift the live counter may have missed</span></li>
+                        <li><span class="change-tag added">Added</span><span><code>ftFullScanIntervalDays</code> setting exposed in Follow Tracker ⚙ Settings panel ("Force full scan after X days", min 1, default 14)</span></li>
+                        <li><span class="change-tag added">Added</span><span>Last full scan date shown below the interval field in Follow Tracker settings</span></li>
+                        <li><span class="change-tag added">Added</span><span>Rescan banner copy now reflects whether a partial or forced full scan is in progress</span></li>
+                        <li><span class="change-tag added">Added</span><span><strong>Bulk Kudos Settings</strong> panel in the sidebar Groups tab — checkbox to control whether "rode with" participants in group activities receive kudos (default: on), persisted via <code>bulkKudosIncludeRodWith</code></span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Bulk kudos now correctly gives kudos to all participants in group/club ride feed entries — previously <code>querySelector</code> returned only the first kudos button per entry, skipping "rode with" athletes entirely</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Bulk kudos own-activity guard no longer skips the whole feed entry — it now skips only the primary athlete's button, so co-riders in the same entry are still included</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Bulk kudos completion notification now reads "athletes" instead of "activities" (the counter reflects individual kudos buttons, not feed entries)</span></li>
+                        <li><span class="change-tag changed">Changed</span><span><code>ftLastFullScanAt</code> and <code>ftFullScanIntervalDays</code> stripped from backup export/import (device-specific scan state, same pattern as <code>ftScanStatus</code>)</span></li>
+                        <li><span class="change-tag changed">Changed</span><span>Manual "Scan Now" in the Follow Tracker sidebar always runs a full scan (both lists)</span></li>
+                    </ul>
+                </article>
+                <article class="release-card" id="v0.2.0">
+                    <div class="release-header">
+                        <span class="release-version">v0.2.0</span>
+                    </div>
+                    <div class="release-date">March 29, 2026</div>
+                    <ul class="changes-list">
+                        <li><span class="change-tag added">Added</span><span>Live follower/following count monitoring — detects count changes while browsing Strava and prompts a rescan when your counts diverge from the last scan</span></li>
+                        <li><span class="change-tag added">Added</span><span>Rescan banner appears at the top of the page (full-width, orange background) when a count change is detected</span></li>
+                        <li><span class="change-tag changed">Changed</span><span>Follower/following scan now uses real browser tab navigation instead of direct fetch requests, fixing Strava's SSR-only HTML response behaviour</span></li>
+                        <li><span class="change-tag changed">Changed</span><span>Scan page limit is now honoured by the tab-based scan (user-configurable via Follow Tracker settings)</span></li>
+                        <li><span class="change-tag changed">Changed</span><span>Backup export/import now strips internal scan-state keys (<code>ftScanStatus</code>, <code>ftNetworkPending</code>, <code>ftLastParseError</code>)</span></li>
+                        <li><span class="change-tag changed">Changed</span><span>Sidebar tabs reordered for improved workflow</span></li>
+                        <li><span class="change-tag changed">Changed</span><span>Extension version in exported backup now read from the manifest (was previously hardcoded)</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Rescan banner no longer dismisses prematurely on an idle status before the scan has started</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Follower count element selector updated to use a resilient <code>data-testid</code> attribute instead of a fragile CSS class name</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span><code>DOMContentLoaded</code> race condition in network interceptor resolved — handler fires immediately when the DOM is already loaded</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Scan timeout now correctly cleared when the tab scan responds successfully</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Removed unreachable fetch-based scan pipeline from scanner.js (superseded by tab-based scan)</span></li>
+                    </ul>
+                </article>
+                <article class="release-card" id="v0.1.0">
+                    <div class="release-header">
+                        <span class="release-version">v0.1.0</span>
+                    </div>
+                    <div class="release-date">March 19, 2026</div>
+                    <ul class="changes-list">
+                        <li><span class="change-tag added">Added</span><span>Follow Tracker tab in the Strava sidebar — scan follower and following lists, detect new follows and unfollows over time</span></li>
+                        <li><span class="change-tag added">Added</span><span>Filterable scan history log with period and type dropdowns, and summary counts</span></li>
+                        <li><span class="change-tag added">Added</span><span>User-configurable scan page limit in Follow Tracker settings</span></li>
+                        <li><span class="change-tag added">Added</span><span>Danger Zone — clear all Follow Tracker data with a typed RESET confirmation</span></li>
+                        <li><span class="change-tag added">Added</span><span>What's New banner shown on extension update, dismissed per version</span></li>
+                        <li><span class="change-tag added">Added</span><span>Resizable sidebar panel with drag handle (size persists across sessions)</span></li>
+                        <li><span class="change-tag added">Added</span><span>Revamped About tab with collapsible sections and version history</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Default tab now activated correctly on popup load</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Removed duplicate FT_DEBUG_LOGGING constant declaration</span></li>
+                    </ul>
+                </article>
+                <article class="release-card" id="v0.0.4">
+                    <div class="release-header">
+                        <span class="release-version">v0.0.4</span>
+                    </div>
+                    <div class="release-date">March 16, 2026</div>
+                    <ul class="changes-list">
+                        <li><span class="change-tag fixed">Fixed</span><span>Filters no longer applied on athlete profile pages — filter state preserved and resumes on return to the dashboard</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Bulk kudos counter and filter info text no longer overwrite each other — split into two separate rows in the status area</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Bulk kudos no longer targets the logged-in user's own activities — own activities detected and skipped</span></li>
+                    </ul>
+                </article>
+                <article class="release-card" id="v0.0.3">
+                    <div class="release-header">
+                        <span class="release-version">v0.0.3</span>
+                    </div>
+                    <div class="release-date">March 1, 2026</div>
+                    <ul class="changes-list">
+                        <li><span class="change-tag added">Added</span><span>Bulk kudos button next to the group filter dropdown — one click to kudo all visible un-kudo'd activities</span></li>
+                        <li><span class="change-tag added">Added</span><span>Progress indicator shows kudos count during bulk operation</span></li>
+                        <li><span class="change-tag added">Added</span><span>Pulsing animation on button while bulk kudos are in progress</span></li>
+                    </ul>
+                </article>
+                <article class="release-card" id="v0.0.2">
+                    <div class="release-header">
+                        <span class="release-version">v0.0.2</span>
+                    </div>
+                    <div class="release-date">February 15, 2026</div>
+                    <ul class="changes-list">
+                        <li><span class="change-tag added">Added</span><span>Persist athlete selection across page reloads</span></li>
+                        <li><span class="change-tag added">Added</span><span>Persist active group filter across page reloads</span></li>
+                        <li><span class="change-tag fixed">Fixed</span><span>Fixed infinite recursion in alphabeticalSort in popup.js</span></li>
+                    </ul>
+                </article>
+                <article class="release-card" id="v0.0.1">
+                    <div class="release-header">
+                        <span class="release-version">v0.0.1</span>
+                    </div>
+                    <div class="release-date">February 14, 2026</div>
+                    <ul class="changes-list">
+                        <li><span class="change-tag added">Added</span><span>Create and manage custom athlete groups</span></li>
+                        <li><span class="change-tag added">Added</span><span>Filter Strava feed by group, ungrouped athletes, or activities without kudos</span></li>
+                        <li><span class="change-tag added">Added</span><span>Group labels on following/followers pages</span></li>
+                        <li><span class="change-tag added">Added</span><span>Batch athlete selection with paginated sidebar UI</span></li>
+                        <li><span class="change-tag added">Added</span><span>Export/import groups for backup and cross-browser transfer</span></li>
+                        <li><span class="change-tag added">Added</span><span>Local storage only — no data sent to external servers</span></li>
+                        <li><span class="change-tag added">Added</span><span>Firefox and Chrome support (Manifest V3)</span></li>
+                    </ul>
+                </article>
             </div>
         </section>
     </main>
@@ -181,53 +353,5 @@
             <p>Browser extension for Strava • <a href="../LICENSE">MIT License</a></p>
         </div>
     </footer>
-
-    <script>
-        function formatDate(iso) {
-            const [y, m, d] = iso.split('-').map(Number);
-            return new Date(y, m - 1, d).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
-        }
-
-        function changeTag(type) {
-            const labels = { added: 'Added', fixed: 'Fixed', changed: 'Changed', removed: 'Removed' };
-            return `<span class="change-tag ${type}">${labels[type] || type}</span>`;
-        }
-
-        async function loadReleases() {
-            const container = document.getElementById('releases-list');
-            try {
-                const response = await fetch('releases.json');
-                const data = await response.json();
-
-                if (!data.releases || data.releases.length === 0) {
-                    container.innerHTML = '<p>No releases available yet.</p>';
-                    return;
-                }
-
-                container.innerHTML = data.releases.map((release, index) => {
-                    const isLatest = index === 0;
-                    const changeItems = (release.changes || []).map(c =>
-                        `<li>${changeTag(c.type)}<span>${c.text}</span></li>`
-                    ).join('');
-
-                    return `
-                        <div class="release-card${isLatest ? ' latest' : ''}">
-                            <div class="release-header">
-                                <span class="release-version">v${release.version}</span>
-                                ${isLatest ? '<span class="badge-latest">Latest</span>' : ''}
-                            </div>
-                            <div class="release-date">${formatDate(release.date)}</div>
-                            ${release.description ? `<p class="release-description">${release.description}</p>` : ''}
-                            ${changeItems ? `<ul class="changes-list">${changeItems}</ul>` : ''}
-                        </div>`;
-                }).join('');
-            } catch (error) {
-                console.error('Failed to load releases:', error);
-                container.innerHTML = '<p style="color:#c00;">Failed to load releases. Please try again later.</p>';
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', loadReleases);
-    </script>
 </body>
 </html>
